@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register | We One Aqua Center</title>
+    <meta name="description" content="Register for swim lessons at We One Aqua Center. Choose level, location, and session time." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body data-page="register">
+    <header class="header">
+      <div class="container">
+        <nav class="navbar" aria-label="Primary">
+          <a class="brand" href="index.html" aria-label="We One Aqua Center home">
+            <img src="assets/img/icon-wave.svg" alt="Wave logo" width="36" height="36" />
+            We One <span>Aqua Center</span>
+          </a>
+          <button class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="primary-navigation">
+            Menu <span></span>
+          </button>
+          <div class="nav-links" id="primary-navigation" data-nav-menu>
+            <a href="index.html#hero">Home</a>
+            <a href="index.html#programs">Programs</a>
+            <a href="schedule.html">Schedule</a>
+            <a href="pricing.html">Pricing</a>
+            <a href="register.html" aria-current="page">Register</a>
+            <a href="index.html#contact">Contact</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="section">
+        <div class="container">
+          <div class="section-header fade-in">
+            <h2>Secure Your Spot</h2>
+            <p>Complete the form below. We'll confirm your placement within one business day.</p>
+          </div>
+          <div class="form-wrapper fade-in">
+            <div class="success-banner" data-success-banner role="status">Thanks! Redirecting you to the confirmation page…</div>
+            <form id="registration-form" action="https://formspree.io/f/xbjvexample" method="POST" novalidate>
+              <div class="form-grid">
+                <div class="form-field">
+                  <label for="student_name">Student name *</label>
+                  <input type="text" id="student_name" name="student_name" autocomplete="name" required />
+                  <span class="error-message" data-error-for="student" aria-live="polite"></span>
+                </div>
+                <div class="form-field">
+                  <label for="dob">Date of birth *</label>
+                  <input type="date" id="dob" name="dob" max="2020-12-31" required />
+                  <span class="error-message" data-error-for="dob" aria-live="polite"></span>
+                </div>
+                <div class="form-field">
+                  <label for="guardian_name">Parent / Guardian *</label>
+                  <input type="text" id="guardian_name" name="guardian_name" autocomplete="name" required />
+                  <span class="error-message" data-error-for="guardian" aria-live="polite"></span>
+                </div>
+                <div class="form-field">
+                  <label for="email">Email *</label>
+                  <input type="email" id="email" name="email" autocomplete="email" required />
+                  <span class="error-message" data-error-for="email" aria-live="polite"></span>
+                </div>
+                <div class="form-field">
+                  <label for="phone">Phone *</label>
+                  <input type="tel" id="phone" name="phone" inputmode="tel" placeholder="(123) 456-7890" required />
+                  <span class="error-message" data-error-for="phone" aria-live="polite"></span>
+                </div>
+                <div class="form-field">
+                  <label for="level">Level *</label>
+                  <select id="level" name="level" required></select>
+                  <span class="error-message" data-error-for="level" aria-live="polite"></span>
+                </div>
+                <div class="form-field">
+                  <label for="location">Preferred location *</label>
+                  <select id="location" name="location" required></select>
+                  <span class="error-message" data-error-for="location" aria-live="polite"></span>
+                </div>
+                <div class="form-field">
+                  <label for="preferred_session">Preferred day &amp; time *</label>
+                  <select id="preferred_session" name="preferred_session" required></select>
+                  <span class="error-message" data-error-for="schedule" aria-live="polite"></span>
+                </div>
+                <div class="form-field full-width">
+                  <label for="medical_notes">Medical notes or accommodations</label>
+                  <textarea id="medical_notes" name="medical_notes" placeholder="Allergies, accessibility needs, etc."></textarea>
+                  <span class="error-message" data-error-for="notes" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="checkbox-group">
+                <label class="checkbox">
+                  <input type="checkbox" name="consent" required />
+                  <span>I authorize We One Aqua Center staff to obtain emergency medical care if needed.</span>
+                </label>
+                <span class="error-message" data-error-for="consent" aria-live="polite"></span>
+
+                <label class="checkbox">
+                  <input type="checkbox" name="photo_consent" value="yes" />
+                  <span>Yes, I allow candid class photos to be used for social media (optional).</span>
+                </label>
+
+                <label class="checkbox">
+                  <input type="checkbox" name="policy" required />
+                  <span>I agree to the <a href="#" target="_blank" rel="noopener">program policies (PDF)</a>.</span>
+                </label>
+                <span class="error-message" data-error-for="policy" aria-live="polite"></span>
+              </div>
+
+              <div class="recaptcha-placeholder" aria-label="reCAPTCHA placeholder">reCAPTCHA placeholder</div>
+
+              <p class="form-help" data-form-status aria-live="polite"></p>
+
+              <button class="btn btn-primary" type="submit">Submit registration</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div>
+          <h4>We One Aqua Center</h4>
+          <p>Warm, welcoming pools and expert-led lessons in City, ON.</p>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <p>120 Waterline Ave<br />City, ON</p>
+          <p><a href="mailto:hello@weoneaqua.ca">hello@weoneaqua.ca</a><br /><a href="tel:+16475550123">(647) 555-0123</a></p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <p><a href="pricing.html">Pricing &amp; Policies</a><br /><a href="schedule.html">View Schedule</a><br /><a href="register.html">Register</a></p>
+        </div>
+        <div>
+          <h4>Policies</h4>
+          <p><a href="#">Privacy Policy</a><br /><a href="#">Cancellation Policy</a></p>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="assets/js/app.js"></script>
+  </body>
+</html>

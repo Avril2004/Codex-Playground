@@ -1,0 +1,30 @@
+<svg width="640" height="480" viewBox="0 0 640 480" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="heroTitle heroDesc">
+  <title id="heroTitle">Kids swimming illustration</title>
+  <desc id="heroDesc">Abstract illustration of swimmers with waves and bubbles.</desc>
+  <rect width="640" height="480" rx="36" fill="#F7FAFB" />
+  <path d="M0 340C50 320 110 310 160 330C240 360 300 320 360 300C420 280 500 280 640 320V480H0V340Z" fill="#38D0C0" opacity="0.16" />
+  <path d="M0 300C80 320 160 290 240 270C320 250 420 250 520 290C560 306 600 310 640 310V480H0V300Z" fill="#0E6F7C" opacity="0.12" />
+  <g opacity="0.8">
+    <circle cx="180" cy="200" r="68" fill="#38D0C0" />
+    <circle cx="180" cy="200" r="40" fill="#F7FAFB" />
+    <rect x="150" y="186" width="60" height="12" rx="6" fill="#0B2E3B" opacity="0.45" />
+    <circle cx="160" cy="192" r="6" fill="#0B2E3B" />
+    <circle cx="200" cy="192" r="6" fill="#0B2E3B" />
+    <path d="M160 224C172 234 188 234 200 224" stroke="#0B2E3B" stroke-width="6" stroke-linecap="round" />
+  </g>
+  <g opacity="0.7">
+    <circle cx="420" cy="170" r="58" fill="#0E6F7C" />
+    <circle cx="420" cy="170" r="34" fill="#F7FAFB" />
+    <rect x="392" y="158" width="56" height="10" rx="5" fill="#0B2E3B" opacity="0.4" />
+    <circle cx="404" cy="162" r="5" fill="#0B2E3B" />
+    <circle cx="434" cy="162" r="5" fill="#0B2E3B" />
+    <path d="M400 190C410 198 430 198 440 190" stroke="#0B2E3B" stroke-width="5" stroke-linecap="round" />
+  </g>
+  <g opacity="0.35">
+    <circle cx="520" cy="360" r="26" fill="#38D0C0" />
+    <circle cx="560" cy="340" r="14" fill="#0E6F7C" />
+    <circle cx="120" cy="340" r="18" fill="#0E6F7C" />
+    <circle cx="80" cy="360" r="10" fill="#38D0C0" />
+    <circle cx="320" cy="360" r="14" fill="#0E6F7C" />
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="flexTitle flexDesc">
+  <title id="flexTitle">Flexible schedule icon</title>
+  <desc id="flexDesc">Calendar with checkmark.</desc>
+  <rect x="10" y="12" width="44" height="40" rx="10" fill="#38D0C0" opacity="0.2" />
+  <rect x="14" y="16" width="36" height="30" rx="8" fill="#0E6F7C" />
+  <path d="M24 12V20" stroke="#38D0C0" stroke-width="4" stroke-linecap="round" />
+  <path d="M40 12V20" stroke="#38D0C0" stroke-width="4" stroke-linecap="round" />
+  <path d="M24 34L30 40L40 30" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
