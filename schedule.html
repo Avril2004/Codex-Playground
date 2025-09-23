@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weekly Schedule | We One Aqua Center</title>
+    <meta name="description" content="View the weekly swim lesson schedule for We One Aqua Center and find your perfect session." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body data-page="schedule">
+    <header class="header">
+      <div class="container">
+        <nav class="navbar" aria-label="Primary">
+          <a class="brand" href="index.html" aria-label="We One Aqua Center home">
+            <img src="assets/img/icon-wave.svg" alt="Wave logo" width="36" height="36" />
+            We One <span>Aqua Center</span>
+          </a>
+          <button class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="primary-navigation">
+            Menu <span></span>
+          </button>
+          <div class="nav-links" id="primary-navigation" data-nav-menu>
+            <a href="index.html#hero">Home</a>
+            <a href="index.html#programs">Programs</a>
+            <a href="schedule.html" aria-current="page">Schedule</a>
+            <a href="pricing.html">Pricing</a>
+            <a href="register.html">Register</a>
+            <a href="index.html#contact">Contact</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="section">
+        <div class="container">
+          <div class="section-header fade-in">
+            <h2>Weekly Swim Lesson Schedule</h2>
+            <p>Filter by level, location, or instructor to find the perfect match.</p>
+          </div>
+
+          <div class="schedule-controls fade-in" aria-label="Schedule filters">
+            <div class="filter-row">
+              <select data-filter="level" aria-label="Filter by level"></select>
+              <select data-filter="location" aria-label="Filter by location"></select>
+              <input type="search" data-filter="search" placeholder="Search instructor or level" aria-label="Search schedule" />
+            </div>
+            <div class="day-tabs" role="tablist" aria-label="Filter by day">
+              <button type="button" class="day-tab active" data-day-tab="All Days" aria-pressed="true">All days</button>
+              <button type="button" class="day-tab" data-day-tab="Mon" aria-pressed="false">Mon</button>
+              <button type="button" class="day-tab" data-day-tab="Tue" aria-pressed="false">Tue</button>
+              <button type="button" class="day-tab" data-day-tab="Wed" aria-pressed="false">Wed</button>
+              <button type="button" class="day-tab" data-day-tab="Thu" aria-pressed="false">Thu</button>
+              <button type="button" class="day-tab" data-day-tab="Fri" aria-pressed="false">Fri</button>
+              <button type="button" class="day-tab" data-day-tab="Sat" aria-pressed="false">Sat</button>
+              <button type="button" class="day-tab" data-day-tab="Sun" aria-pressed="false">Sun</button>
+            </div>
+          </div>
+
+          <div class="schedule-table-wrapper fade-in">
+            <table class="schedule-table" aria-live="polite">
+              <thead>
+                <tr>
+                  <th scope="col">Day</th>
+                  <th scope="col">Time</th>
+                  <th scope="col">Level</th>
+                  <th scope="col">Pool</th>
+                  <th scope="col">Instructor</th>
+                  <th scope="col">Spots left</th>
+                  <th scope="col"><span class="sr-only">Register</span></th>
+                </tr>
+              </thead>
+              <tbody data-schedule-body></tbody>
+            </table>
+          </div>
+          <div class="empty-state fade-in" data-empty-state hidden>
+            <p>No classes match your filters right now. Try another level or location.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="cta-band fade-in">
+            <h3>Found your class?</h3>
+            <a class="btn btn-primary" href="register.html">Complete your registration</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div>
+          <h4>We One Aqua Center</h4>
+          <p>Warm, welcoming pools and expert-led lessons in City, ON.</p>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <p>120 Waterline Ave<br />City, ON</p>
+          <p><a href="mailto:hello@weoneaqua.ca">hello@weoneaqua.ca</a><br /><a href="tel:+16475550123">(647) 555-0123</a></p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <p><a href="pricing.html">Pricing &amp; Policies</a><br /><a href="schedule.html">View Schedule</a><br /><a href="register.html">Register</a></p>
+        </div>
+        <div>
+          <h4>Policies</h4>
+          <p><a href="#">Privacy Policy</a><br /><a href="#">Cancellation Policy</a></p>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="assets/js/app.js"></script>
+  </body>
+</html>

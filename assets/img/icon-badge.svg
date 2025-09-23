@@ -1,0 +1,6 @@
+<svg width="72" height="72" viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="badgeTitle badgeDesc">
+  <title id="badgeTitle">Instructor badge</title>
+  <desc id="badgeDesc">Shield with star representing certified instructor.</desc>
+  <path d="M12 12H60V38C60 48 54 58 36 64C18 58 12 48 12 38V12Z" fill="#0E6F7C" />
+  <path d="M36 28L39.7082 36.2918H48L41.1459 41.2082L43.7082 50L36 44.7918L28.2918 50L30.8541 41.2082L24 36.2918H32.2918L36 28Z" fill="#38D0C0" />
+</svg>

@@ -1,0 +1,8 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="groupTitle groupDesc">
+  <title id="groupTitle">Small groups icon</title>
+  <desc id="groupDesc">Three people symbols representing community.</desc>
+  <circle cx="20" cy="22" r="10" fill="#38D0C0" opacity="0.7" />
+  <circle cx="36" cy="18" r="8" fill="#0E6F7C" opacity="0.85" />
+  <circle cx="44" cy="28" r="9" fill="#38D0C0" opacity="0.6" />
+  <path d="M10 44C14 38 20 36 26 38C32 40 38 38 44 34C50 30 56 32 60 36V52H4V46C6 46 8 45 10 44Z" fill="#0E6F7C" opacity="0.2" />
+</svg>

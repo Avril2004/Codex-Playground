@@ -1,0 +1,8 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="warmTitle warmDesc">
+  <title id="warmTitle">Warm pool icon</title>
+  <desc id="warmDesc">Thermometer with waves.</desc>
+  <rect x="18" y="8" width="16" height="36" rx="8" fill="#0E6F7C" opacity="0.85" />
+  <circle cx="26" cy="48" r="10" fill="#38D0C0" />
+  <path d="M26 32V44" stroke="#ffffff" stroke-width="4" stroke-linecap="round" />
+  <path d="M14 52C18 50 22 50 26 52C30 54 34 54 38 52C42 50 46 50 50 52" stroke="#38D0C0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

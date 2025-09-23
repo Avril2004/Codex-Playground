@@ -1,0 +1,8 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="certTitle certDesc">
+  <title id="certTitle">Certified badge icon</title>
+  <desc id="certDesc">Ribbon badge with checkmark.</desc>
+  <circle cx="32" cy="24" r="20" fill="#38D0C0" opacity="0.2" />
+  <circle cx="32" cy="24" r="14" fill="#0E6F7C" />
+  <path d="M26 24L30 28L38 20" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M24 34L20 56L32 48L44 56L40 34" fill="#0E6F7C" opacity="0.85" />
+</svg>
